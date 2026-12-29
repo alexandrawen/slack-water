@@ -233,7 +233,7 @@ It's Friday, and the whole town's in the Galley. Someone's got a fiddle. It's ho
 You don't remember deciding to. You never do. There's always a side door, and you've always known where it is, from about a minute after you've come in. You've left some of the best evenings of your life by the side door. Nobody ever minds. Nobody ever *notices*. You've been quite proud of that.
 "Thirty-one," says Hob. He's doing the pans.
 "Thirty-one what?"
-"Coats. On the hooks. I count 'em. I can't do plates, but I've never been wrong on a coat." He doesn't turn round. "Every Friday, about now, it goes to thirty. And somebody comes in and says, *Where's the Reckoner?* And I say, *They'll be back in a minute.*" He rinses one. "I've been saying it for a year."
+"Coats. On the hooks. I count 'em. I can't do plates, but I've never been wrong on a coat." He doesn't turn round. "Every Friday, about now, it goes to thirty. And somebody comes in and says, *Where's the Reckoner?* And I say, *{Subll} be back in a minute.*" He rinses one. "I've been saying it for a year."
 You hadn't known that anyone was saying anything.
 * Hang your coat back up >> "Thirty-one," says Hob, with satisfaction. You go back in. "There you are," yell about nine people. It's as if somebody had put a hot brick in your chest. || grew+1, hob+2
 * Go, but go out through the front, and say goodnight >> It takes you forty minutes. Everyone's got something to tell you. You're kissed by a fisherman. You get home with your ears ringing. You'd no idea it took so long. You'd no idea it was that that you'd been missing. || grew+1, care+1, lumen+1

@@ -60,7 +60,7 @@ function txt(s){const inner=x=>SW.braces(x,g=>{let m;
   if(g[0]==='$')return'\u0003'+esc((S.ask[g.slice(1)]||'\u2026').replace(/[.\s]+$/,''))+'\u0004';
   if(g.startsWith('n:'))return['nothing','one','two','three','four','five','six','seven','eight','nine','ten'][num(g.slice(2))]||num(g.slice(2));
   if(g==='name')return esc(S.name);if(g==='fam')return esc(S.famName||'your familiar');
-  if(g==='fam2')return esc(S.fam2Name||'the other one');if(g==='Famdesc')return D.familiars[S.famKind||'cat'].d;if(g==='Subs')return PR[S.pr][1];
+  if(g==='fam2')return esc(S.fam2Name||'the other one');if(g==='Famdesc')return D.familiars[S.famKind||'cat'].d;if(g==='Subs')return PR[S.pr][1];if(g==='Subll')return{she:'She',he:'He',they:'They'}[S.pr]+'\u2019ll';
   if(g.includes('?')){const i=g.indexOf('?'),[a,b]=SW.splitTop(g.slice(i+1),'|');return inner(cond(g.slice(0,i))?a:b)}
   return g});
  return SW.md(smart(inner(s))).replace(/\u0001/g,'<em class="hand">').replace(/\u0002/g,'</em>').replace(/\u0003/g,'<span class="mine">').replace(/\u0004/g,'</span>')}
