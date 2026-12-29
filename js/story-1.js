@@ -4,7 +4,7 @@
 #ferry The Last Ferry
 @ch 0
 @age 29
-You turned twenty-nine on a Sunday, and on the Monday you handed in your keys.
+You turned twenty-nine on a Saturday, and on the Monday you handed in your keys.
 Ten years at the College of Soundings came down to one trunk, one good pen, and a brown paper parcel holding the only bound copy of your life's work. The porter wished you luck in the voice people use for weather. Then the gate shut, and you stood on the pavement with your hands empty, waiting to feel something the size of the occasion.
 What you felt was hungry.
 "Is there anybody meeting you?" the porter had asked, through the bars.
