@@ -4,7 +4,7 @@
 #ferry The Last Ferry
 @ch 0
 @age 29
-You turned twenty-nine on a Tuesday, and on the Wednesday you handed in your keys.
+You turned twenty-nine on a Sunday, and on the Monday you handed in your keys.
 Ten years at the College of Soundings came down to one trunk, one good pen, and a brown paper parcel holding the only bound copy of your life's work. The porter wished you luck in the voice people use for weather. Then the gate shut, and you stood on the pavement with your hands empty, waiting to feel something the size of the occasion.
 What you felt was hungry.
 "Is there anybody meeting you?" the porter had asked, through the bars.
@@ -23,7 +23,7 @@ You think about it. "I hope so," you say.
 
 #ferry2
 "You'll be the new Reckoner, then," says the ferry's captain, who has come out to look at the dusk and, incidentally, at you.
-You say you don't think so. You say you were a scholar, or you were until Wednesday.
+You say you don't think so. You say you were a scholar, or you were until Monday.
 "What's a scholar when they've stopped?"
 It is a very good question, and you have been avoiding it for four days.
 "Well," he says, kindly enough, "it's slack water. Tide's gone all the way out and hasn't made up its mind to come back. Twenty minutes, maybe, when the whole sea just stands there. Best time to come into harbour. Nothing's pulling at you." He taps the rail twice. "People always want to hurry it. I never saw the point."
