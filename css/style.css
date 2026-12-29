@@ -175,7 +175,8 @@ dialog{border:0;padding:0;width:min(940px,100vw);height:min(92vh,1000px);max-wid
 html{-webkit-text-size-adjust:100%;text-size-adjust:100%}button,a,summary,label{-webkit-tap-highlight-color:rgba(255,230,166,.22);touch-action:manipulation}
 body{min-height:100dvh}#hud{padding-top:max(10px,env(safe-area-inset-top));padding-left:max(clamp(16px,4vw,40px),env(safe-area-inset-left));padding-right:max(clamp(16px,4vw,40px),env(safe-area-inset-right))}
 footer{padding-bottom:max(26px,env(safe-area-inset-bottom))}#fam{margin-bottom:env(safe-area-inset-bottom)}
-input,textarea,select{font-size:max(16px,1em)!important;border-radius:3px}input,textarea{-webkit-appearance:none;appearance:none}input[type=checkbox]{-webkit-appearance:auto;appearance:auto}
+input,textarea,select{font-size:max(16px,1em)!important;border-radius:3px}input:not([type=radio]):not([type=checkbox]),textarea{-webkit-appearance:none;appearance:none}
+input[type=radio],input[type=checkbox]{-webkit-appearance:auto;appearance:auto;width:22px;height:22px;flex:0 0 auto;margin:0 .35em 0 0;accent-color:var(--ac)}.rad{display:inline-flex;align-items:center;min-height:44px;margin-right:1.1em;cursor:pointer}.rad:has(input[type=radio]:checked){font-weight:700}
 dialog{overscroll-behavior:contain}#dbody,.bound{-webkit-overflow-scrolling:touch;overscroll-behavior:contain}
 @media(max-width:700px){dialog{width:100vw;max-width:100vw;height:100dvh;max-height:100dvh;margin:0;border:0;padding-top:env(safe-area-inset-top);padding-bottom:env(safe-area-inset-bottom)}}
 @media(hover:none){.chips button:hover,.pcard:hover{border-color:var(--line)}}
