@@ -1,5 +1,7 @@
 # A Catalogue of Wandering Lights
 
+*By Linnet Wick and AW*
+
 *Slack Water*
 
 A journaling game of ten years, one sea, and the people you meet on the way.
@@ -41,9 +43,10 @@ Clearing your browser's site data deletes them, so copy your logbook out now and
 | `index.html` | The page itself |
 | `css/style.css` | Colours, type and layout |
 | `js/data.js` | People, chapters, recipes, compendium. Good place to start editing |
-| `js/story-1.js` to `story-14.js` | The story. 11 has the growth arcs, 12 the interludes, 13 the later people, 14 the biscuit, the memos, the dream, the lamp and the door |
+| `js/story-1.js` to `story-15.js` | The story. 11 has the growth arcs, 12 the interludes, 13 the later people, 14 the biscuit, the memos, the dream, the lamp and the door, 15 the true things and the three long stories |
 | `js/story-hearts.js` | The one-to-one scenes |
 | `js/thirty-six.js` | The thirty-six questions, and seven people's answers: one line each, in order |
+| `js/shelf.js` | The dictionary, one supper told six ways, the light across the water, the empty page, and leaving the book to the next one |
 | `js/night.js` | The lamp that reads, the Adding Door, the nets, the sea-chest, the index at the back of the bound book |
 | `js/hobbies.js`, `js/blocks.js` | Hobbies and walks; help for a blocked brain |
 | `js/deck.js`, `js/botany.js`, `js/portraits.js`, `js/map.js` | Cards, plants, creatures, the map and the stamps, drawn by code |

@@ -182,3 +182,13 @@ dialog{overscroll-behavior:contain}#dbody,.bound{-webkit-overflow-scrolling:touc
 @media(hover:none){.chips button:hover,.pcard:hover{border-color:var(--line)}}
 .pcard>.cam{width:62px;grid-row:span 2}.folk .cam{width:120px}.who img{height:auto}.homes{border:1px solid var(--line);border-radius:4px;padding:14px 18px;margin:1.4em 0;font-size:.95em}
 .cam{height:auto;object-fit:cover}#toast>*:nth-last-child(n+5){display:none}
+
+/* the shelf */
+.boardf label.rad input[type=checkbox]{vertical-align:middle;margin-right:.4em}
+.by{font:italic 400 22px/1.4 var(--dis)!important;opacity:.95;margin-top:.7em!important}
+textarea{field-sizing:content;min-height:7.5em}.write.big textarea{min-height:22em}.code{font:14px/1.4 ui-monospace,Menlo,monospace!important;font-size:16px!important;word-break:break-all;field-sizing:fixed}
+.dict{margin:1em 0}.dict>div{border-top:1px solid var(--line);padding:.8em 0;break-inside:avoid}.dict dt{font:400 26px/1.2 var(--dis)}.dict dt i{font-size:.7em;opacity:.7;margin-left:.3em}.dict dd{margin:.25em 0 0}.dict small{display:block;margin-top:.35em;color:var(--soft);padding-left:1.2em;border-left:2px solid var(--line)}
+.signal{font:400 clamp(22px,4.6vw,30px)/1.5 var(--dis);letter-spacing:.06em;text-align:center;padding:1.2em .8em;margin:1.2em 0;background:rgba(0,0,0,.28);border-radius:4px;color:#ffe6a6;text-shadow:0 0 22px rgba(255,220,140,.6)}
+.was{border-left:3px solid var(--ac);padding-left:18px;margin:1em 0}.found{background:#fbf3dc;color:#3a2c22;padding:22px 26px 16px;margin:1.4em 0;border-radius:2px;box-shadow:0 10px 26px rgba(0,0,0,.3);font-family:var(--dis);font-size:1.1em}.found .prompt{font-style:italic;opacity:.72;color:inherit}.found .sg{text-align:right;font-style:italic}.cover2{font:italic 400 clamp(24px,5vw,32px)/1.4 var(--dis);text-align:center;padding:1em 0}
+.wpick label{display:grid;grid-template-columns:auto 1fr;gap:12px;padding:12px 0;border-top:1px solid var(--line);cursor:pointer}.wpick small{display:block;color:var(--soft)}.heir .rad{display:flex!important;margin-right:0}
+.boardf label.rad:has(#poly){display:block;position:relative;padding-left:36px;margin-right:0;line-height:1.5}.boardf #poly{position:absolute;left:0;top:.15em;margin:0}.boardf label.rad:has(#poly) small{display:block}
