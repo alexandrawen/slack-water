@@ -47,6 +47,7 @@ Clearing your browser's site data deletes them, so copy your logbook out now and
 | `js/story-hearts.js` | The one-to-one scenes |
 | `js/thirty-six.js` | The thirty-six questions, and seven people's answers: one line each, in order |
 | `js/shelf.js` | The dictionary, one supper told six ways, the light across the water, the empty page, and leaving the book to the next one |
+| `js/lent.js` | A finished answer for every journal prompt, for when your brain is blocked. Plain text |
 | `js/night.js` | The lamp that reads, the Adding Door, the nets, the sea-chest, the index at the back of the bound book |
 | `js/hobbies.js`, `js/blocks.js` | Hobbies and walks; help for a blocked brain |
 | `js/deck.js`, `js/botany.js`, `js/portraits.js`, `js/map.js` | Cards, plants, creatures, the map and the stamps, drawn by code |
@@ -92,7 +93,7 @@ A paragraph. "Speech," says Teo. *Italics* and **bold** work.
 - `@set` gives things: `lumen+1`, `comp:azurling`, `recipe:tarts`, or any word you like, to check for later.
 - `@set fact:key` keeps a true fact in the logbook. The facts are at the end of `js/self-words.js`.
 - `RET` as a page name means "back to the season".
-- Every new `?` key also wants a line in `js/blocks.js`.
+- Every new `?` key also wants a line in `js/blocks.js` (a sentence to finish, and a smaller question) and a finished answer in `js/lent.js`.
 
 ## Rebuild the epub
 
