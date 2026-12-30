@@ -28,6 +28,10 @@ Each keyword is a separate life. Saves stay in the browser that you played in. T
 
 Clearing your browser's site data deletes them, so copy your logbook out now and then (**Logbook > Copy the whole log**, which is Markdown for Obsidian).
 
+## If you wrote on paper
+
+**Logbook > Save > Pages from your notebook** takes a page code, and puts what you wrote by hand into the life it belongs to. It fills in the entries marked *On paper*, adds the rest, and never changes anything you typed. The code is made from a transcription, by a small tool that isn't part of the site.
+
 ## Read it straight through
 
 **Logbook > Your story** keeps the pages you've read and the choices you made, in order, like a novel.

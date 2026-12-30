@@ -103,6 +103,30 @@ GAMES.page=function(el,S,done){const P=S.log.filter(x=>x.k==='page');let cur=nul
 /* ---------- what you leave: a book handed on ---------- */
 const WK=()=>'~will',wills=()=>{try{return JSON.parse(GAME.store.get(WK())||'[]')}catch(x){return[]}},putW=a=>GAME.store.set(WK(),JSON.stringify(a.slice(-12)));
 const enc=o=>btoa(unescape(encodeURIComponent(JSON.stringify(o)))),dec=s=>{const o=JSON.parse(decodeURIComponent(escape(atob(s.replace(/\s+/g,'')))));if(!o||o.v!=='will'||typeof o.n!=='string'||!Array.isArray(o.p))throw 0;const c=(x,n)=>String(x||'').slice(0,n);return{v:'will',id:c(o.id,24),n:c(o.n,40),line:c(o.line,400),obj:c(o.obj,120),p:o.p.slice(0,5).map(q=>({q:c(q&&q.q,400),x:c(q&&q.x,4000),a:+(q&&q.a)||0}))}};
+/* ---------- pages from your notebook: writing done on paper, put into the life it belongs to ---------- */
+const PAPER='(On paper.)';
+function pagesIn(S,code){let o;try{o=JSON.parse(decodeURIComponent(escape(atob(String(code).replace(/\s+/g,'')))))}catch(x){return null}
+ if(!o||o.v!=='pages'||!Array.isArray(o.p))return null;
+ const N=GAME.N,sq=s=>String(s||'').replace(/\s+/g,' ').trim(),r={added:0,filled:0,same:0,left:[],asks:0};
+ const AGES=Object.values(N).filter(n=>n.age&&n.ch!==undefined).map(n=>[n.age,n.ch]).sort((a,b)=>a[0]-b[0]);
+ const chOf=a=>AGES.reduce((c,q)=>q[0]<=a?Math.max(c,q[1]):c,0),ageOf=c=>(AGES.find(q=>q[1]===c)||[S.age])[0];
+ const ASKS=new Set(Object.values(N).flatMap(n=>n.items.filter(i=>i.t==='ask').map(i=>i.k)));
+ /* most pages don't say which chapter they're in, so follow the links on from the ones that do */
+ const CH={},Q=Object.values(N).filter(n=>n.ch!==undefined).sort((x,y)=>x.ch-y.ch).map(n=>[n.id,n.ch]);Q.forEach(([i,c])=>CH[i]=c);
+ const next=n=>n.items.flatMap(i=>[].concat(i.to||[])).filter(i=>N[i]&&CH[i]===undefined);
+ while(Q.length){const [i,c]=Q.shift();next(N[i]).forEach(z=>{CH[z]=c;Q.push([z,c])})}
+ [['vesper',2],['high',6],['halfmoon',7]].forEach(([p,c])=>D.live[p].cases.forEach(z=>{if(CH[z]===undefined){CH[z]=c;const R=[z];while(R.length)next(N[R.shift()]).forEach(w=>{CH[w]=c;R.push(w)})}}));
+ for(const q of o.p.slice(0,600)){const x=String(q&&q.x||'').slice(0,40000).trim();if(!x)continue;
+  if(q.ask){if(ASKS.has(q.ask)&&!S.ask[q.ask]){S.ask[q.ask]=x.slice(0,160);r.asks++}continue}
+  const n=N[q.n];if(!n)continue;const it=q.k?n.items.find(i=>(i.t==='write'||i.t==='draw')&&i.k===q.k):null;if(q.k&&!it)continue;
+  const k=it?q.k:'margin',E=S.log.filter(e=>e.n===q.n&&e.k===k);
+  if(E.some(e=>sq(e.text)===sq(x))){r.same++;continue}
+  const p=E.find(e=>e.text===PAPER);if(p){p.text=x;p.hand=1;r.filled++;continue}
+  if(it&&E.length&&k!=='rest'){r.left.push(n.title||q.n);continue}
+  const near=S.log.find(e=>e.n===q.n),a=+q.a||0,ch=near?near.ch:n.ch!==undefined?n.ch:a?chOf(a):CH[q.n]!==undefined&&CH[q.n]<=S.ch?CH[q.n]:S.ch,age=near?near.age:n.age||a||(ch===S.ch?S.age:ageOf(ch));
+  const e={k,n:q.n,vis:'hand',ch,age,prompt:it?GAME.plain(it.txt):n.title?'In the margin of \u201c'+GAME.plain(n.title)+'\u201d':'In the margin',text:x,at:+q.d||Date.now(),hand:1};
+  let i=S.log.length;while(i>0&&S.log[i-1].ch>ch)i--;S.log.splice(i,0,e);r.added++}
+ GAME.save();return r}
 GAMES.will=function(el,S,done){const E=S.log.filter(x=>x.text&&x.text!=='(On paper.)'&&x.k!=='letter29'),was=S.will;let sel=new Set(was?was.sel:[]);
  const code=()=>{const w=S.will;el.innerHTML=`<h2>What You Leave</h2><p>${t('You put them where they\u2019ll be found: one behind the kettle, one under the stairs. You don\u2019t say where. That\u2019s the whole point of it.')}</p><p>${t('You shut the logbook. It\u2019s got a good deal fatter. You leave it on the kitchen table, where Ottoline left hers.')}</p><p><b>The next life you start in this browser</b> will be offered the house, as you left it. It won\u2019t know you. It\u2019ll only have what you\u2019ve given it.</p><p><b>Or give it to somebody.</b> Send them the game, and this code. They paste it in on their boarding card, and they move into your house. All they\u2019ll ever see is the pages you\u2019ve picked, your line, the thing you left, and your name.</p><label class="sr" for="wcode">The code</label><textarea id="wcode" class="code" rows="5" readonly>${enc(w.o)}</textarea><div class="tools"><button class="go small" data-c>Copy the code</button><button class="quiet" data-e>Change what you\u2019re leaving</button></div><p class="hint" aria-live="polite" id="wm"></p>`;
   $('[data-c]',el).onclick=()=>{const a=$('#wcode');a.focus();a.select();const ok=()=>$('#wm').textContent='Copied. It\u2019s theirs now.';(navigator.clipboard?navigator.clipboard.writeText(a.value):Promise.reject()).then(ok,()=>{try{document.execCommand('copy');ok()}catch(x){$('#wm').textContent='Press and hold the code to copy it.'}})};$('[data-e]',el).onclick=form};
@@ -129,5 +153,5 @@ const offers=(S,N)=>{const L=S.live,p=L.p,o=[],un=k=>N[k]&&!S.seen[k];const back
  const order=p==='vesper'?['cen','walk','nine']:p==='high'?['walk','cen','nine']:['nine','walk','cen'],gate=p==='vesper'?(L.s>=4?2:L.s>=2?1:0):3;
  order.slice(0,gate).forEach(g=>{const k=LONG[g].find(un);if(k)o.push([k,N[LONG[g][0]].title,k===LONG[g][0]?'A long story, with room to write in it':'A long story. You\u2019ve left it half way'])});return o};
 const bookBit=S=>`${(S.words||[]).length?`<section class="bch"><h2>Words you made</h2><dl class="dict">${S.words.map(w=>`<div><dt>${e(w.w)}</dt><dd>${e(w.m)}</dd></div>`).join('')}</dl></section>`:''}${S.heir?`<section class="bch"><h2>Found in the house</h2>${S.heir.p.slice(0,(S.heir.f||[]).length).map(q=>`<article><p class="bq">${t(e(q.q))}</p>${q.x.split(/\n+/).map(p=>`<p>${e(p)}</p>`).join('')}<p class="bs">${e(S.heir.n)}</p></article>`).join('')}</section>`:''}`;
-window.SHELF={DICT,SUP,LT,TY,LONG,offers,nextFound,boardBit,boardWire,boardGet,bookBit,enc,dec,today};
+window.SHELF={pagesIn,DICT,SUP,LT,TY,LONG,offers,nextFound,boardBit,boardWire,boardGet,bookBit,enc,dec,today};
 })();
