@@ -18,6 +18,7 @@ There's a dinner. It turns out you're famous. Your *Catalogue* is in its ninth p
 "We've kept your rooms," he says. "I always told them you'd come home."
 "I was told he said, *They'll be back when the money runs out,*" somebody mutters, two places down.
 And, my God, the *rooms*. The desk's by the window, and the good lamp's lit, and someone has put a bowl of your favourite pears out. You stand there, and it goes through you like a hook: how much you'd loved it. It wasn't only the work. You had loved being somebody who belonged to it.
+"I don't like it here," says {fam}, very low. "You've gone all small."
 %ask pear | What did they remember to put on the desk, to make you want to stay? | e.g. the blue teapot, a letter of apology
 ? belonged | Write about a place you belonged to that wasn't good for you. Be fair to it. Tell the truth about the pears.
 -> c5_leila
@@ -122,6 +123,7 @@ They had forgotten it was there. There are people of thirty who've never seen it
 %still sky | Look up. / No: further. / It's been there every single night of your life.
 Leila's hand is in yours. You're not sure who did that.
 "Well," she says faintly, "I'm definitely sacked."
+Somebody's got hold of your sleeve. You can't see who. "That was you," says Anselm's voice. "You did that. I'm only saying it now because you can't see my face."
 ? dark | Write about the darkest sky you've ever stood under. Who was next to you? What went quiet?
 -> c5_after
 
@@ -199,6 +201,7 @@ Dell gives you a pole with notches cut in it. "One for each of you. So as you'll
 = It's from the lagoon >> In the {colour} gourd there's an octopus. She looks at you. She looks at the party. She pulls the stopper in after her. "Occupied," says {fam}. || lumen+2
 @set jewel:bangle
 "And this isn't a present," says Dell, "it's equipment," and shoves a bangle over your knuckles. It's driftwood, silver with age, worn as smooth as a wrist. "It floats. So if you go down, some of you'll come up."
+That night you lie on your back and look up at it. "They've put their initials in," says {fam}. "Up on the big beam, where it's dark. They did it when you'd gone for the water." You find them, one after another, with a candle. Yours is there as well. Somebody's left a space next to it, and put a very small {fam}.
 ? roof | Who's helped to put a roof over you? What would you like them to know about what's gone on under it since?
 @set lumen+1, home+1
 -> RET
@@ -210,6 +213,7 @@ Yours goes out among the rest, wobbling.
 Leila's comes out as a sort of map. It opens all at once, if you pull the two corners. "It's a Miura fold," she says. "He was an astronomer. It's for sending things up in rockets. You fold up something as big as a room, and it comes undone with one tug." It sinks. "It isn't really for *boats,*" says Leila.
 %ask mislaid | Whose name (or nickname, or initials) do you write on the boat? | e.g. the girl on my corridor who taught me to sign
 "You could just write to them," says Junie, who's here for the week and is soaked to the skin. "I do deliver." She gives you a stamp.
+{fam} puts one in too. It's very badly folded. "Who's that to?" you ask. "A man with a sandwich," says {fam}, and won't say another word about it.
 @set junie+1, care+1
 -> RET
 
@@ -222,6 +226,9 @@ It's *snowing upward*. All of them, everywhere, all along the mile of the reef, 
 * Find the one you want to be next to, and be next to them >> They're looking for you too, as it happens. There's not a lot of moon left, just enough to see each other's teeth. "You've got a bit of reef on you," they say, and take it off your cheek with their thumb, and don't take the thumb away. || spawn_near, lumen+1, care+1
 * Get all your friends into one enormous, slimy embrace >> "This is disgusting," sobs Leila, joyfully, from somewhere in the middle. Nobody lets go. || oye+1, bao+1, hob+1, thessaly+1, junie+1, leila+1
 * Float on your back, all by yourself, in the middle of it >> You're thirty-five years old. You're an animal in the sea. There's nothing whatever that you ought to be doing. || wonder+2, nerve+1
+"Does it do this every *year*?" says {fam}, pink from end to end.
+"Yes," you say.
+"And you *knew*," says {fam}.
 @set comp:spawnmoon, lumen+2
 %thank water | They're all treading water in a ring, pink to the ears. Choose one. What will you never forget about them tonight? | You tell them. They don't say anything clever. They get hold of your hand under the water, and they give it a squeeze: one, two, three.
 ? spawn | Write about a night when everything happened at once. If you haven't had it yet, write it in advance.
@@ -237,6 +244,9 @@ On the twelfth morning, the wind comes round.
 "Somebody look," says Dell. "Somebody go and look. I can't."
 You make yourself put your face in. And there's *colour*. Not all of it. The quick bright ones have suffered. But the violet held, and the slow growers held, and next to them, in their shade, so did others that had no business surviving. That's what does it, you see, as clearly as if you'd been handed it: it was never that you'd found the right one. It was that you'd planted *all sorts*.
 Ruta wades in next to you, in all her clothes. She doesn't say anything. She puts her forehead down on your shoulder like a horse.
+There's a noise. It takes you a minute to work it out. It's the whole village, lined up along the walkway in their nightclothes, and they're banging saucepans.
+"What's that for?" you ask.
+"It's for you, you clot," says Oye, and hits hers with a spoon.
 @set reef_hi, lumen+3, craft+2, care+1, home+2
 ? heat | What held, when it got hot? What did you have more than one kind of?
 -> mk2
@@ -247,7 +257,7 @@ You're so tired you try to be sad and happy in turns, and get muddled.
 "Half," says Ruta. "Do you know what we had last time? None." She's already got the clippers out. "We take from the ones that lived. We plant those. That's not a consolation prize, that's the job."
 @set reef_mid, lumen+2, craft+1, care+1, home+1
 ? heat | Half of it lived. Write about something you half-saved. What did you grow from the half?
--> mk2
+-> fk_count
 
 #hf4_lo
 You do it all right. That's what you keep on telling yourself. The buckets, the shade, the days and nights. You'd planted for speed, though, for quick bright growth, something to *show* people; and when the heat comes, it goes through the nursery like a hand wiping down a slate.
@@ -260,7 +270,7 @@ On the fourth day Dell comes running. One. There's one, at the back, under the l
 In a year, there are thirty of it.
 @set reef_lo, lumen+1, care+2, nerve+1, home+1
 ? heat | Write about the one small thing that lived.
--> mk2
+-> fk_count
 
 #hf5 The Birthday
 You wake up, and there's a flag on your hut. You're thirty-six. They've gone completely mad. There's a cake in the shape of an azurling. There's a play, in which Thessaly plays you, with an ink moustache, and *does the voice*. Everyone gives you a thing they've made, and none of it is any good, and you could die of it.
@@ -348,6 +358,6 @@ At the base of the big dome coral, where the light comes in sideways, you see an
 **O**.
 You've got six of them. Oye lays them in a row on the boards, still wet. She doesn't say anything. No one does. There's one missing, and you're all afraid to guess.
 ? halfmoon | You've made a second life, and it's a good one, and you're going to leave it. What did this one teach you that the first one couldn't?
--> in_gault
+-> fk_pack
 
 `);

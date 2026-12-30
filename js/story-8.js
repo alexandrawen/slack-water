@@ -70,6 +70,8 @@ Whatever it was that took the name out of every mouth in the world, it had never
 * Learn it >> It takes you all afternoon in the water, with the old one correcting you. You've got it by sundown: up, up, up, and *off the end*. You don't know what it means. You know just what sort of a person it is. || craft+1, wonder+2, whistle_name
 * Whistle back: *She's not here. We're looking for her.* >> You can't, of course. You don't have the grammar. You put your hand flat on that old scarred head and you think it, as loud as you can. She lets out a breath. She swims with you, right to the edge of the bay, and stops there, with her head up, until you're out of sight. || care+2, wonder+1, whistle_name
 * Hold on to Hob >> He's shaking. "She remembers," he keeps on saying. "Twenty years. She remembers, and I bloody don't." "You dropped your cup," you tell him. "Some of you does." || hob+3, care+1, whistle_name
+They follow the boat out. There's one whistle that you haven't heard before, two notes up and a wobble, and they do it again and again, and each time they do it they look at you.
+"That's yours," says {fam}. "They've got the wobble exactly."
 @set comp:namekeeper, lumen+2
 ? whistle | If you'd picked your own name as a small wild thing, just for its sound, how would it go? Who still calls you by an old one?
 -> NIGHT
@@ -115,7 +117,9 @@ Nobody's hurt. They just sort of *leave,* like cathedrals being tactful. The was
 You lie on the warm deck to dry, all in a row. No one speaks for quite a while.
 %still deck | Warm planks. Salt, drying tight on your arms. / Somebody's elbow is against your elbow. Neither of you moves it. / A very long way under you, fourteen hearts, each one as big as a stove, going slowly.
 "They keep her in the middle," Teo says. "Did you see? They'd put her in the middle."
+No one makes any remark about it. But it's a hot night, and you all sleep out on the deck, and when you wake up at about four you find that you've got three of them on one side of you and three on the other, and somebody's foot.
 @set comp:standingsleeper, lumen+1
 ? middle | Who's kept you in the middle while they slept, or stood watch? Who do you put in the middle?
 -> NIGHT
+
 `);

@@ -47,7 +47,7 @@ Clearing your browser's site data deletes them, so copy your logbook out now and
 | `index.html` | The page itself |
 | `css/style.css` | Colours, type and layout |
 | `js/data.js` | People, chapters, recipes, compendium. Good place to start editing |
-| `js/story-1.js` to `story-15.js` | The story. 11 has the growth arcs, 12 the interludes, 13 the later people, 14 the biscuit, the memos, the dream, the lamp and the door, 15 the true things and the three long stories |
+| `js/story-1.js` to `story-16.js` | The story. 11 has the growth arcs, 12 the interludes, 13 the later people, 14 the biscuit, the memos, the dream, the lamp and the door, 15 the true things and the three long stories, 16 the warm moments as each season ends |
 | `js/story-hearts.js` | The one-to-one scenes |
 | `js/thirty-six.js` | The thirty-six questions, and seven people's answers: one line each, in order |
 | `js/shelf.js` | The dictionary, one supper told six ways, the light across the water, the empty page, and leaving the book to the next one |

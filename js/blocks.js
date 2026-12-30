@@ -132,7 +132,14 @@ walk_d:'There\u2019s washing out, and somebody\u2019s...|What have they mended b
 nine_a:'I told myself that I wouldn\u2019t, and by about the fourth day...|What did you do for it that there wasn\u2019t any point in doing?',
 nine_b:'What I actually said was, \u201c...\u201d|What were you holding?',
 nine_c:'We\u2019d have to go and get some...|What would you argue about?',
-nine_d:'There wasn\u2019t any... left.|What have you still got one of?'
+nine_d:'There wasn\u2019t any... left.|What have you still got one of?',
+press:'I looked back through the page, and there was one word that had gone right through, and it was...|Is it somebody that you see every day?',
+boots:'First I open the window, and then I...|Which side of the bed?',
+sleeptalk:'I used to say it about eleven times a day, and it was...|Who\u2019d have noticed that it had stopped?',
+knees:'I\u2019m up to my knees, and it\u2019s freezing, so I\u2019ll just say that...|Who\u2019s watching from the beach?',
+eggtimer:'The first one up would be... and they\u2019d say that I...|Which one would you want to argue with?',
+sandwich:'They could have had anyone, and they went and picked...|What had you got on your nose?',
+queue:'Right at the back, looking at their shoes, there\u2019s...|What have they brought?'
 };
 window.UNSTICK=[
  'Set a timer for three minutes, and don\u2019t let the pen stop. If you\u2019ve nothing to say, write \u201cI\u2019ve nothing to say\u201d until something else barges in.',

@@ -330,7 +330,7 @@ The goose shuts its eyes. All at once it looks extremely old.
 * Light the lamp, the way Ottoline did >> You strike the match. The goose watches it catch. She makes a noise that you've never heard a goose make. It's quite soft. It's what somebody'd say if they came in, late, and found that you had waited up. || wonder+2, lumen+2
 * Ask if she'd like her chair moved nearer the stove >> She'd like it moved nearer the stove. She'd like it moved back. She'd like it moved two inches to the left. "She's staying," whispers {fam}, wild with joy. || care+1, craft+1, lumen+1
 @set goose, bern
--> ARC5
+-> af_stool
 
 #joy_v1 The Last Pen You'll Ever Need
 @set fact:biro

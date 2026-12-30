@@ -10,6 +10,7 @@ Nobody says anything. Hob gives her his good hat.
 So then it's nine fugitives, one familiar, and a barrel. You buy a donkey. She's called Committee, because she only moves once everybody's had their say.
 "Where does it go?" asks Perigee, looking up the valley. The river comes down it in long brown loops, out of hills, out of blue hills, out of something white.
 "To where it starts," says Thessaly. "There's a house at the top. They've got a telescope. They were very nice, and they'd got just the one rule." She frowns. "I think that it was one."
+"I'm not walking," says {fam}. {fam} and the donkey look at each other for some time. "It's all settled," says {fam}. "I'm luggage."
 ? walk | You're walking away from something large, with everything you own on a donkey. What did you bring that's useless? Who is walking next to you, and what are you talking about, in order not to talk about it?
 -> WALK : Start walking
 
@@ -82,6 +83,7 @@ You go down there with Anselm and listen. It's true. It's got the rhythm, but it
 * Tell it what the sea is like now >> You sit on the slipway until midnight. You leave nothing out. You tell it about the ebb. The lake's quiet for a bit. And then, in its own small cold voice, it starts to make a different sound. It's a lake sound. It's rather nice. "I think it's been waiting to be let off," says Anselm. || care+1, wonder+1, anselm+1
 * Take a jarful with you >> You carry it, all the way up and all the way back down, and it's two years before you can pour it out, off the reef at Halfmoon, at high water. It goes in with no more fuss than somebody slipping into their seat at the theatre. || care+1, nerve+1, lakejar
 * Join in with the singing >> You know all of the words. You find out you're homesick, so badly it bends you double. An enormous shepherd puts an arm round you. "I know, love," he says. "I know. I've never been either." || wonder+1, care+1, hob+1
+"It's doing awfully well," says Anselm, "when you think that nobody's told it." He tucks your hand under his arm for the steep bit, and forgets to give it back.
 @set comp:inlandtide, lumen+1
 ? pines | What do you miss that you never really had?
 -> h_w
@@ -147,6 +149,9 @@ Everybody is looking hard at the scenery.
 * "I'M NOT FINE!" >> "There you go," says the mountain. And somebody takes hold of your one hand, and somebody else takes the other, and there you stand, on a hillside, not fine, in excellent company. || care+2, oye+1, junie+1
 * "WHO ASKED YOU?" >> "You did," says the echo. "*You walked nine miles.*" Junie laughs so much she has to sit down in the heather. Then you do. || nerve+1, junie+2
 * Whisper something, so low that only the mountain hears >> The answer comes back a long time later, when you're almost in the trees, and so quietly it might be the wind. You don't tell anybody what it was. You keep it for years. || wonder+2
+{fam} waits till the others have gone on ahead. "IT'S VERY COLD UP HERE," says {fam}, to the valley, quite gruffly.
+*I'M SO GLAD I CAME,* says the valley.
+"That's not what I said," says {fam}.
 @set comp:trueecho, lumen+1
 ? echo | Write down the thing you tell everybody. Then write what would come back.
 -> h_w
@@ -263,6 +268,7 @@ Everyone waits.
 * Tell them yours >> You say it to the ceiling. No one gasps. "Oh, that," says Oye. "I've known that since second year." "Same," says Hob. "Budge up." || care+1, oye+1, hob+1, mabb+1
 * Ask if you can keep it for another night >> "That's a truth as well," says Anselm, and passes you the hot brick. || nerve+1, anselm+1, mabb+1
 * Tell them that you can't write any more >> It's quiet. "Well, no," says Thessaly after a time, puzzled. "It's winter." || wonder+2, thessaly+1, mabb+1
+Somebody's got icy feet, and they've put them on your legs. You don't ask who. "Whoever that is," you say to the dark, "you can leave them there." No one owns up. But after a moment there's another pair.
 ? truths | In the dark, all in one bed, nobody can see your face. Go on.
 -> RET
 

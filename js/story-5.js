@@ -154,6 +154,7 @@ You swim. It's dark, and then it's blue. You think of Bao: *it's the coming up w
 [love=ilvane] Out past the drop-off, very deep, a small light is burning, as high as it will go. It stays there till sunset.
 [love=kit] Kit's in the pilot boat, with his cap on backwards. He's been going round and round the spot since Tuesday, and he's worn a groove. "I didn't like that one," he says into your neck. "That was a rotten dip."
 [love=rafa] Rafa was supposed to be counting. He'd got as far as nine thousand breaths, he says, and then he lost his place, and had to start again. He's got you by both ears. "One," he keeps saying.
+And {fam} is sitting on your boots. {fam} has been sitting on them the whole time, on the end of the jetty, and wouldn't let anybody move them. "I kept them warm," says {fam}. "I didn't know what else to do."
 ? surface | You went down, and you came back up. What did you leave on the bottom? What have you got in your hand?
 -> in_lamp : Home
 
@@ -217,6 +218,7 @@ He doesn't say it like a joke. "I put in where you were," he says. "In the book.
 Ruta and Dell, sunburnt, carrying between them, in a barrel of warm water, a piece of living reef.
 And on the last evening a party of thirty girls walk in off the sand from the direction of the city. None of them is wearing gloves.
 You go along the rows with a lantern, and lose count, and start again.
+There's a woman near the end that you don't know. She's holding an umbrella. "You lent it to me at Port Lorne," she says. "It was raining. It's been nine years. I've been hoping you'd need something."
 ? gather | If you sent out a call, who'd come walking over the sea floor for you? Name them, one by one. What would each of them be carrying?
 -> c8_eve
 
@@ -427,6 +429,7 @@ You were twenty-nine. There was a leak over the bed. You'd got one trunk, one pe
 "Well?" says {fam}, in a while. "Was it mostly insults?"
 You're laughing. You've got ink all down the side of your left hand.
 {i:Purpose of travel,} you'd written, on the ferry: {$purpose}.
+"You could put in that I'm still here," says {fam}. "If they're worrying."
 ? answer | Write back. Answer the question that they asked you. Tell them what happened to the thing they were afraid of. Tell them something they'd never believe.
 %draw last | One last card. For whoever's next.
 -> ep_last

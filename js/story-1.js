@@ -160,6 +160,7 @@ There's a custom, {fam} says. When a Reckoner opens a new log, they write the fi
 "What did Ottoline write?"
 "Mostly insults."
 You take the blank page after the last page. You uncap the pen.
+"I wasn't reading it," says {fam}, who's got ink on them. "I was only looking to see if I was in it."
 %colour seal | You'll want sealing wax. There are four stubs in the drawer, and each of them, says {fam}, was mixed for a different sort of secret.
 = For secrets that keep >> You melt the {colour} one. It sets like iron. "That's the good stuff," says {fam}. "She used it on her will. And on the marmalade." || craft+1
 = For secrets that giggle >> You melt the {colour} one, and it *sniggers*. "Oh no," says {fam}. "That's a prank stub. It'll do that every time anyone walks past it for ten years." It does, too. You get rather fond of it. || wonder+1, giggle
@@ -297,6 +298,7 @@ On the longest night of the year, Low Vesper turns off every lamp, even the ligh
 The candles go along the wall until there's a second coast, made of light, lying on the water beside the first.
 *Solstice* means "the Sun stands still," Anselm tells you, with wax on his cuff. It's been setting a bit farther along the hill each night; and then for a few days it doesn't. It stops there, as if it had forgotten something, and it goes back for it.
 "She used to cry at this," Hob mutters. "Otti. Every year. Said there was someone who ought to be holding the other end."
+Somebody puts a scarf round your neck, from behind. It's still warm. By the time you've turned round, they're all looking at the sea, extremely hard, and Teo's got a bare neck and is pretending that she hasn't.
 ? night1 | Who would you pass a candle to, if they could be on the wall beside you tonight? What would you want them to see?
 -> RET
 
@@ -345,6 +347,7 @@ You sink, very slowly, saluting.
 "It's been an honour," says Junie, up to her chin.
 "The mail," you say, going under, "must get through."
 The town takes its hats off. Someone plays a bugle. For weeks afterwards people come up to you in shops to tell you, with tears in their eyes, how much it meant to them.
+"Good salute," says {fam}, wringing out.
 @set junie+2, shells+2
 -> RET
 
@@ -361,6 +364,8 @@ They're gone in four minutes.
 "Too much ginger," says Hob, eating his ninth.
 "Do you know why it's called a *toast?*" shouts Junie, on her feet, with a glass. "They used to put toast in it! In the wine! With spices! It was to take away the taste!" She peers into hers. "It'd be a kindness," she says.
 Somewhere past midnight you look down the length of the table, at all the elbows and candle-ends and crumbs, and see someone has laid one place too many, there at the end, where the light is good. And nobody's moved it. And it's turned out you're the one who laid it.
+"Shove up," says Hob, coming along behind with the pan. He's talking to the man on your left. "That's the Reckoner's place. That's where they sit."
+You hadn't known that you'd got one.
 @set hob+1, clue_place
 ? table30 | You're thirty, or near enough. Who's at your long table tonight? What did each of them bring? What did you?
 -> RET

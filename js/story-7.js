@@ -11,6 +11,7 @@ But Bao's been asked to run a school. The infirmary in Meridian has written to L
 "One year," says Junie. "Then everyone's back at mine. I don't care who's dying." She's got a sack over her shoulder. "In the meantime you'll write. Properly. Not *the weather is changeable*. I'll know. I read them all."
 The jetty empties, one boat at a time. By the evening there's nobody on it but you.
 You've got a rented room by a harbour you don't know, with one chair in it.
+"There's only the one chair," says {fam}. You both look at it. "I don't mind," says {fam}. "I'll have the chair."
 ? scattered | Your friends have scattered, for good reasons. Write about the first evening. What do you eat? What do you almost turn around and say, and to whom?
 -> l_hub
 
@@ -176,6 +177,9 @@ And after that you begin to hear the room. There's a couple breaking up very pol
 "Oh," you think. "It's you. Hello."
 %still tea | The second pot. / The cup's just too hot to hold, and then it's exactly right. / You notice the moment it changes. / You're not waiting for anyone.
 You leave an enormous tip.
+{fam} is waiting up when you get in. "Well?" says {fam}. "What were you like?"
+"I was quite good company, actually."
+"I could have told you *that*," says {fam}.
 @set lumen+2, wonder+1, care+1, alone_ok
 ? alone | Take yourself out to dinner. Where do you go? What do you order? What are you like, as company?
 -> l_hub
@@ -229,6 +233,7 @@ You look along the row. Everyone's looking straight ahead with great concentrati
 [love=ilvane] There's a puddle by your foot. There wasn't one before. In it is a pearl the size of a hazelnut, black as a mussel, and a scrap of kelp that says, in terrible handwriting: {i:I'm given to understand that this is done with JEWELLERY.}
 [love=kit] Kit's not looking at you. He's looking at the brides, with his ears going red. "I did think," he says, "I might not go home tonight. I might just not go. And see how that went." He opens his hand. It's a ring, plaited out of squeezebox wire. "And then the next night the same."
 [love=rafa] Rafa gets down on one knee, and it's on a cake. "No, wait," says Rafa. He gets up. He's got icing to the thigh. He looks for the ring in every pocket he has, and hands you the things to hold: a snail, a pencil, half of a roll. It's on his own finger. He'd put it there so that he wouldn't lose it.
+"I'm not crying," says {fam}, from inside your hat. "I'm from the sea."
 ? vows | Write a vow. It doesn't have to be to a person. Make it small enough that you could keep it tomorrow.
 -> w_dance
 
@@ -246,6 +251,9 @@ Pru's got violets in her buttonhole. So has Junie; so, you see, have half of the
 You dance too. You dance with everyone. You dance with Connie Mabb, who leads. Quite late, you go and sit down on the gunwale of a stranded boat with your shoes off, hot and happy and hoarse, and look at them all under the lanterns.
 %thank wedding | They're all out there, under the lanterns, treading on each other's feet. Think of one thing you're grateful for tonight, and say it to whoever's nearest. | "I know," says Fitz, who's nearest, looking straight ahead. "Shut up. I know." He gives you his handkerchief, and then he has to have it back.
 You'd worried that it would be different. It is different. You've all of you come back a slightly different shape, and somehow or other it still goes together.
+"You're doing it again," says {fam}.
+"Doing what?"
+"Counting them." {fam} leans on your foot. "They're all here. I've checked."
 ? danced | It's your turn to look at everyone from the edge of the dance floor. Who's there? Who's changed, and who hasn't, and which one's better?
 -> c6_ilv
 

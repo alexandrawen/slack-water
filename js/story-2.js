@@ -156,6 +156,7 @@ You could go down. No one would think less of you. You check, quite carefully, a
 "Take your time," says a gull. It doesn't, of course. But it's got that sort of face.
 So you put one foot back on the rock, because you'd like to see the top.
 It isn't graceful. You arrive on your stomach. It's still the top.
+"I've seen worse," says {fam}. There's a pause. "I haven't," says {fam}. "But I was very impressed."
 @set nerve+1, care+1
 -> gn_top
 
@@ -176,6 +177,9 @@ Inside there's a stone bottle of plum brandy, two-thirds full, and four tin cups
 And there the ink has gone. It hasn't faded. It's been *taken*, clean off the cloth, as though the sentence had been looked at by something that wanted it.
 Bao reads it over your shoulder. She taps the letter. *Who's M?*
 You pour plum brandy into three of the cups. After a moment, you fill the fourth.
+Then she gets you by the shoulders, and turns you to face the edge, and points: all the way down, to the boat, and the wet black rock where you'd started. She points at you. *You did that,* signs Bao. *Say it back.*
+*I did that,* you sign.
+*Bigger,* signs Bao.
 @set summit, clue_M, bao+1, lumen+2, comp:gnomon
 ? summit | Write the view from the top of something hard you did. Who was in the boat below, jumping up and down?
 -> RET
@@ -370,5 +374,7 @@ On the top of the wardrobe the brown paper parcel is still facing the wall. You 
 The tide, such as it is, stands still in the channel. Teo has the wheel. She's gone the colour of milk.
 "Nothing's pulling at us," you tell her.
 "No," she says. She lets out a breath, and turns the *Second Opinion* toward the gap in the reef.
+Up the hill, in the window, somebody's lit the lamp. It isn't even dark. "She's early," says {fam}, who's looking back so that you won't have to.
 -> in_log : Go
+
 `);

@@ -57,6 +57,7 @@ There's a pause.
 * Go and make the first apology, though it was only a third your fault >> "Which third?" says Oye. You tell her. She thinks it over. "I'd have said a quarter," she says, and shoves up to make room. || care+1, oye+1, bao+1
 * Throw a ham >> There isn't a ham. You use a cabbage. It's magnificent. By sunset there's cabbage in the rigging, and Teo is laughing so hard she's making no sound at all. || nerve+1, teo+1, lumen+1
 * Ask Thessaly what happened next >> "It was the best day of the whole trip," she says wonderingly. "I didn't know that. I'd got it filed under *ham*." || thessaly+2, wonder+1
+Much later, when all the lamps are out, there's a snort from one of the bunks. "A whole *ham*," says Teo's voice. It's about an hour before everybody's stopped.
 ? quarrel | Write about a stupid argument. What was it actually about?
 -> SIT:VOYAGE
 
@@ -173,6 +174,7 @@ Then your own face comes up, out of the green, seven years younger than you are.
 * Tell them one true thing >> They can't hear you, of course. But they turn their head slightly, as you would for a voice in the next room. You remember it. You actually remember it: a night at the College, late, when for no reason at all you'd felt somebody be kind. || wonder+2, care+1
 * Show off >> You do a handstand. You nearly go in. You point to your boat, your muscles, your ridiculous friends. Below you, the young scholar in the good collar puts a hand up to their mouth, and starts to grin. || nerve+2, perigee+1
 * Leave a message for whoever will be looking up in seven years >> You take Perigee's greasepaint, and write it across your own palm, and hold it to the water, and keep it there until your arm shakes. "What did you put?" they ask. You show them. They're quiet. Then they hold their own hand out next to yours. || perigee+2, wonder+1
+"I'd have got into that one's trunk as well," says {fam}, looking down at the water.
 @set comp:laggard, lumen+1
 ? mirror7 | Go back seven years. Where are you standing? What are you wearing? You can get one sentence through. What is it?
 -> NIGHT
@@ -244,6 +246,7 @@ The fourth figure has no face. The bronze is smooth there, like a pebble. But sh
 * Help them find something lost >> There's always something. This year it's a goat. It takes you all day, and it's on the chapel roof. By the time you've got it down, you can't feel your face, and there's a child asleep on your shoulder, and Thessaly is carrying the goat. "I see," she keeps on saying. "Oh, I see." || thessaly+2, care+2
 * Polish the statue with her >> You do an elbow each. She works slowly round to the blank face. She polishes that longest. "I'm sorry," she says to it. "I'm sure you were one of my favourites." || thessaly+2, wonder+1, clue_statue
 * Lie on your back in the square and let it snow away from you >> After a minute or two you can't tell whether the snow's going up or you're going down. Everything that drifts is feeding something. You stay until Hob comes out, says you're a pair of idiots, and lies down as well. || wonder+2, hob+1
+Bao's been walking round it with her head on one side. *If they did us,* she signs, *that one'd be you.* She's pointing at the one who's looking at the others.
 @set comp:upsnow, lumen+1
 ? statue | If a town put up a statue of you and your friends, for something that took you an afternoon, what would it be for?
 -> NIGHT
@@ -393,6 +396,8 @@ Teo doesn't ask for a heading. She's already putting the wheel over, north, towa
 * "I have to put this right." >> "We," say about five people. || nerve+1, vow_right
 * "I didn't know." >> "No," says Thessaly. "And now you do. That's the worst part over. Well. It's the worst part started." || care+1, vow_know
 * Say nothing. Go below, and open the parcel at last >> You read it straight through, all night. It's good. That's what is unbearable. Every line of it is in love. || wonder+1, craft+1, vow_read
+"I sat on that map for a month," says {fam}, in your collar. "It was warm. I never read it, either." It's the nearest thing to a hug that you've ever had from {fam}, and it goes on until you're out of sight of land.
 ? catalogue | Write about something you made with love that was used for something you didn't intend. Or: what do you owe to the things you know a great deal about?
 -> b_open : North, then
+
 `);

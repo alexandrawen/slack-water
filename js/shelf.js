@@ -147,11 +147,15 @@ const boardGet=()=>{const v=$('[name=heir]:checked').value;if(v==='')return null
 /* ---------- true things, offered where they belong ---------- */
 const TY={vesper:['ty_v1','ty_v2'],high:['ty_h1','ty_h2','ty_h5','ty_h3','ty_h7','ty_h6','ty_h4'],halfmoon:['ty_m1','ty_m2','ty_m3','ty_m4','ty_m5']},LONG={cen:['cen1','cen2','cen3','cen4'],walk:['walk1','walk2','walk3','walk4'],nine:['nine1','nine2','nine3','nine4']};
 const offers=(S,N)=>{const L=S.live,p=L.p,o=[],un=k=>N[k]&&!S.seen[k];const back=p==='vesper'?[]:p==='high'?TY.vesper:[...TY.vesper,...TY.high.filter(k=>k!=='ty_h4')];
+ if(p!=='vesper'||L.s>=4)S.love.filter(k=>un('lv_'+k)&&(k!=='perigee'||S.seen.perigee5)).slice(0,1).forEach(k=>o.push(['lv_'+k,D.people[k].n.replace(/^Dr\. /,'').split(' ')[0].replace('Rafael','Rafa')+"'s got something to say",'It won\u2019t take a tide']));
  const mine=TY[p].filter((k,i)=>un(k)&&(k==='ty_h4'?L.s>=3:k==='ty_m5'?L.s>=2:k==='ty_v2'?L.s>=2:k==='ty_v1'?L.s>=1:true)),old=back.filter(un);
  mine.slice(0,p==='vesper'?1:2).concat(old.slice(0,1)).forEach(k=>o.push([k,N[k].title,'It won\u2019t take a tide']));
  if(S.love.length){const r=S.love.map(k=>'row_'+k).find(un);if(r)o.push([r,N[r].title,'It starts about nothing']);}
  const order=p==='vesper'?['cen','walk','nine']:p==='high'?['walk','cen','nine']:['nine','walk','cen'],gate=p==='vesper'?(L.s>=4?2:L.s>=2?1:0):3;
  order.slice(0,gate).forEach(g=>{const k=LONG[g].find(un);if(k)o.push([k,N[LONG[g][0]].title,k===LONG[g][0]?'A long story, with room to write in it':'A long story. You\u2019ve left it half way'])});return o};
 const bookBit=S=>`${(S.words||[]).length?`<section class="bch"><h2>Words you made</h2><dl class="dict">${S.words.map(w=>`<div><dt>${e(w.w)}</dt><dd>${e(w.m)}</dd></div>`).join('')}</dl></section>`:''}${S.heir?`<section class="bch"><h2>Found in the house</h2>${S.heir.p.slice(0,(S.heir.f||[]).length).map(q=>`<article><p class="bq">${t(e(q.q))}</p>${q.x.split(/\n+/).map(p=>`<p>${e(p)}</p>`).join('')}<p class="bs">${e(S.heir.n)}</p></article>`).join('')}</section>`:''}`;
-window.SHELF={pagesIn,DICT,SUP,LT,TY,LONG,offers,nextFound,boardBit,boardWire,boardGet,bookBit,enc,dec,today};
+/* one warm moment as each season ends. Add a page's name here, in the right season, and it turns up by itself */
+const SEASON={vesper:[['sn_v1'],['sn_v2'],['sn_v3'],['sn_v4'],['sn_v5'],['sn_v6']],high:[['sn_h1'],['sn_h2'],['sn_h3'],['sn_h4']],halfmoon:[['sn_m1'],['sn_m2'],['sn_m3'],['sn_m4'],['sn_m5t','sn_m5']]};
+const season=(L,N,S)=>(SEASON[L.p][L.s]||[]).find(k=>N[k]&&!S.seen[k]);
+window.SHELF={season,SEASON,pagesIn,DICT,SUP,LT,TY,LONG,offers,nextFound,boardBit,boardWire,boardGet,bookBit,enc,dec,today};
 })();

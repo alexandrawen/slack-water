@@ -896,4 +896,40 @@ The clock says ten past four. There's a fly on the window, on the outside, and I
 Next door, somebody drops a saucepan lid, and it goes round and round and round, and gets faster, and stops. {fam} opens one eye. I can smell rain, but it isn't raining. I've got this pen. There's a little hair stuck in the nib, so all my *y*s have got tails.
 
 Now it's eleven minutes past.
+= press
+It's Junie. I went back and looked. I'd written a list of who was coming on Sunday, and it's all quite faint, and then there's *Junie*, and you could find it in the dark with your thumb.
+
+It wasn't about anything. I'd put, "Junie, chairs?" I think that I press because I'm always half expecting to be told that I've made her up.
+= boots
+I move the chair. It doesn't matter where it was. I can't be in a room for ten minutes without shifting the chair a bit nearer to the window, and then I sit in it, and say "There."
+
+I've done it in a prison, as a visitor. I did it in a hotel for one night. {fam} says it's like a dog going round and round. If you ever came in, and I'd gone, and you wanted to know if it was me who'd been there, you'd only have to look at the marks on the floor.
+= sleeptalk
+"It's nothing." I must have said it twenty times a day. I'd be standing there with something broken in both my hands, and somebody'd say, "What's happened?" and out it came.
+
+I think that it stopped last winter. I'd dropped a whole tray. Hob put his head round the door, and I heard myself say, "It's *everything*," and burst out laughing. He got the broom. I haven't said the other one since, or if I have, then nobody's believed it.
+= knees
+I'd go in as far as my waist, because I'm a coward, and I'd want to be sure that it had hold of me.
+
+I'd say it to a friend whom I never thanked. I'd say, "You were the one who made it bearable. I told everybody that it was the work. It was you, coming in at four with the bad biscuits." I'd say, "I noticed when you left. I said that I hadn't."
+
+Then I'd stand there, and see if it'd come out, and I should think that my teeth would be chattering so much that nobody could hear.
+= eggtimer
+Hob would say that I've never once sent a plate back. Bao would say that I'm slow, but I don't let go. Leila would say, "They check," and she'd think that it was the highest praise there is, and she'd be right.
+
+Oye'd say that I'm braver than I look, and that I look like a wet cat. Anselm would've written his down, and then he'd lose it, and say, "It was only that I'm glad."
+
+{fam} would say, "You're warm."
+
+I'm not allowed to argue. I'm sitting on my hands. I'd just like it put down that I wanted to.
+= sandwich
+She was the only other person in the waiting room, and there were thirty chairs. She came and sat down in the one next to mine. I remember that I was quite annoyed.
+
+She said, "You look as if you know what's going on." I didn't. I'd been crying in the lavatory, and I'd put my jumper back on inside out. I asked her about it, years later. She said that she'd seen the label sticking up at the back of my neck. She'd thought: *that one won't mind me.*
+= queue
+There'd be the man from the ticket office. I only ever said good morning to him. But he'd say, "You said it every time. You said it on the day of the strike."
+
+There'd be a girl I taught for one term, who never opened her mouth. She'd have a book with her, and she wouldn't say anything now, either. She'd just show me the front page, where it says who it's for.
+
+And right at the end there'd be somebody that I'd quarrelled with. They'd say, "I only came to see what the queue was for." I'd say, "Well, you're in it now."
 `);
